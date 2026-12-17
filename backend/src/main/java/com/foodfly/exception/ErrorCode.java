@@ -1,0 +1,27 @@
+package com.foodfly.exception;
+
+/**
+ * Canonical machine-readable error codes for FoodFly REST responses.
+ */
+public enum ErrorCode {
+    VALIDATION_ERROR,
+    BAD_REQUEST,
+    UNAUTHORIZED,
+    INVALID_CREDENTIALS,
+    TOKEN_EXPIRED,
+    INVALID_TOKEN,
+    TOKEN_REVOKED,
+    FORBIDDEN,
+    ACCOUNT_PENDING_APPROVAL,
+    ACCOUNT_SUSPENDED,
+    ACCOUNT_DEACTIVATED,
+    ACCOUNT_REJECTED,
+    ACCOUNT_LOCKED,
+    RESOURCE_NOT_FOUND,
+    METHOD_NOT_ALLOWED,
+    DUPLICATE_EMAIL,
+    DUPLICATE_PHONE,
+    CONFLICT,
+    SERVICE_UNAVAILABLE,
+    INTERNAL_SERVER_ERROR
+}

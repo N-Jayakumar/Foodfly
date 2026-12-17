@@ -1,0 +1,52 @@
+# Security / Local JWT Keys & Signing Certificates (never commit dev/prod keys; test-only keys live in backend/src/test/resources)
+backend/keys/
+backend/uploads/
+*.key
+*.pem
+!backend/src/test/resources/test-*.pem
+*.jks
+*.keystore
+*.p12
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.android
+backend/.env
+
+# Java / Maven / Quarkus
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Node / Vite / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+*.local
+
+# IDE / Editors
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Test & Scratch artifacts
+*.tmp
+*.bak
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Exclude test signing keys
+backend/src/test/resources/test-*.pem
